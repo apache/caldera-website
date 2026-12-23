@@ -21,3 +21,8 @@ fully endorsed by the ASF.
 
 The [Incubator branding guide](https://incubator.apache.org/guides/branding.html#disclaimers) explains
 this text.
+
+## License
+
+The website is licensed under the [Apache License, Version 2.0](LICENSE). `LICENSE` also names the
+third-party files and their licenses.
