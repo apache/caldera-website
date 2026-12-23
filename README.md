@@ -25,4 +25,5 @@ this text.
 ## License
 
 The website is licensed under the [Apache License, Version 2.0](LICENSE). `LICENSE` also names the
-third-party files and their licenses.
+style sheet and the icons that come from other projects, with their licenses. The names and logos of other
+organizations belong to their owners.
