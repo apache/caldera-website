@@ -16,6 +16,13 @@ footer {
   background-color: black !important;
 }
 
+/* The lettering of the Apache Incubator logo is black. */
+footer img {
+  background-color: white;
+  border-radius: 4px;
+  padding: 8px;
+}
+
 input,textarea {
   border: none !important;
   background-color: rgb(17, 17, 17) !important;  
@@ -107,6 +114,9 @@ nav {
 
 .navbar {
   background-color: black;
+}
+.navbar-burger {
+  color: white;
 }
 .navbar-item > a {
   color: white !important;
