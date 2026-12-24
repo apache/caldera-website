@@ -26,6 +26,9 @@ document.addEventListener('DOMContentLoaded', () => {
             el.classList.toggle('is-active');
             $target.classList.toggle('is-active');
 
+            // Tell screen readers whether the menu is open
+            el.setAttribute('aria-expanded', el.classList.contains('is-active'));
+
         });
     });
 });
