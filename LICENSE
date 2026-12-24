@@ -219,8 +219,9 @@ Bulma 0.9.1 (includes minireset.css 0.0.6)
   Source:  https://github.com/jgthms/bulma
 
 Ionicons 5 (color changed to white)
-  Files:   img/logo-github.svg, img/logo-medium.svg, img/logo-slack.svg,
-           img/logo-youtube.svg, img/mail-outline.svg, img/reader-outline.svg
+  Files:   img/logo-discord.svg, img/logo-github.svg, img/logo-medium.svg,
+           img/logo-slack.svg, img/logo-youtube.svg, img/mail-outline.svg,
+           img/reader-outline.svg
   Notice:  Copyright (c) 2015-present Ionic (http://ionic.io/)
   Source:  https://github.com/ionic-team/ionicons
 
